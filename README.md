@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/stellar_echo_6779), commit
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-10-22 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
 | [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-10-22 |
-| [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-10-22 |
+| [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-10-22 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-19 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-10-19 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-10-19 |
