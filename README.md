@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/stellar_echo_6779), commit
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-27 |
 | [The Hunger Shift](./practice/data_modeling/the-hunger-shift) | Data Modeling | Easy | 2026-10-22 |
 | [The Balance Always Reconciles](./practice/data_modeling/the-balance-always-reconciles) | Data Modeling | Medium | 2026-10-22 |
-| [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-10-22 |
+| [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-22 |
 | [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-10-22 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-10-22 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
